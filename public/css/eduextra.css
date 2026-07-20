@@ -1,0 +1,30 @@
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+body {
+    font-family: 'Inter', sans-serif;
+}
+.form-transition {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.hidden-form {
+    display: none;
+    opacity: 0;
+    transform: translateY(10px);
+}
+.active-form {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 24px;
+}
+.club-card:hover .hover-lift {
+    transform: translateY(-4px);
+}
+.custom-scrollbar::-webkit-scrollbar { width: 6px; height: 6px; }
+.custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: #c5c5d3; border-radius: 10px; }
