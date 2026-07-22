@@ -235,8 +235,20 @@ function closeMembersModal() {
     document.body.classList.remove('modal-open');
 }
 document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') closeMembersModal();
+    if (e.key === 'Escape') { closeMembersModal(); closeRegister(); }
 });
+
+function openRegister(id) {
+    document.getElementById('register-id').value = id;
+    document.getElementById('register-modal').classList.remove('hidden');
+    document.getElementById('register-modal').classList.add('flex');
+    document.body.classList.add('modal-open');
+}
+function closeRegister() {
+    document.getElementById('register-modal').classList.add('hidden');
+    document.getElementById('register-modal').classList.remove('flex');
+    document.body.classList.remove('modal-open');
+}
 </script>
 
 <div id="register-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">

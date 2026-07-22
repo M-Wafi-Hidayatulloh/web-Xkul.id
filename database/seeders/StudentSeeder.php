@@ -31,7 +31,7 @@ class StudentSeeder extends Seeder
             User::create([
                 'name' => $s['name'],
                 'email' => $s['email'],
-                'password' => $s['password'],
+                'password' => bcrypt($s['password']),
                 'role' => 'student',
             ]);
         }
