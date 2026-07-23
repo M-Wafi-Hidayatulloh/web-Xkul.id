@@ -44,7 +44,16 @@
             </div>
         </div>
 
-        <div class="mt-12 bg-primary-container rounded-xl p-8 text-center">
+        <div class="mt-12 bg-surface-container-low border border-outline-variant rounded-xl p-8 text-center">
+            <span class="material-symbols-outlined text-primary text-5xl mb-3">play_circle</span>
+            <h3 class="font-title-md text-title-md text-on-surface mb-2">Lihat Demo Aplikasi</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant mb-4">Tonton video tutorial penggunaan XKUL.id.</p>
+            <a href="https://youtu.be/PMEhsPUcdmY?si=-Yy6By-Oz6KUMjki" target="_blank" class="inline-flex items-center gap-2 bg-primary text-on-primary px-6 py-3 rounded-lg font-bold hover:opacity-90 transition-all">
+                <span class="material-symbols-outlined">smart_display</span> Tonton Demo
+            </a>
+        </div>
+
+        <div class="mt-6 bg-primary-container rounded-xl p-8 text-center">
             <h3 class="font-title-md text-title-md text-on-primary mb-2">Butuh Bantuan Lebih Lanjut?</h3>
             <p class="font-body-md text-body-md text-on-primary/80 mb-4">Hubungi admin sekolah atau pembina ekskul untuk pertanyaan lebih detail.</p>
             <a href="mailto:admin@xkul.id" class="inline-flex items-center gap-2 bg-on-primary text-primary px-6 py-3 rounded-lg font-bold hover:opacity-90 transition-all">
