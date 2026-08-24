@@ -27,13 +27,6 @@
                 <span class="font-headline-lg text-headline-lg text-on-primary">12rb</span>
                 <span class="font-label-md text-label-md text-primary-fixed-dim uppercase tracking-wider">Siswa Bergabung</span>
             </div>
-            <div class="w-px h-12 bg-on-primary/20"></div>
-            <div class="flex flex-col items-center">
-                <a href="https://youtu.be/PMEhsPUcdmY?si=-Yy6By-Oz6KUMjki" target="_blank" class="flex items-center gap-1 text-on-primary hover:opacity-80 transition-opacity">
-                    <span class="material-symbols-outlined text-[20px]">play_circle</span>
-                    <span class="font-label-md text-label-md uppercase tracking-wider">Demo</span>
-                </a>
-            </div>
         </div>
         <div class="absolute top-0 right-0 w-64 h-64 bg-secondary-container/10 rounded-full blur-3xl -mr-32 -mt-32"></div>
         <div class="absolute bottom-0 left-0 w-96 h-96 bg-primary-container/20 rounded-full blur-3xl -ml-48 -mb-48"></div>
